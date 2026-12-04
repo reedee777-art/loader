@@ -485,7 +485,86 @@ function checkClock() {
         return false;
     }
 
+    // =========================================================
+    // #timeLeft + data-timer   (info-card "Time Left")
+    // Пример: <h3 id="timeLeft" data-timer="119">01:44</h3>
+    // =========================================================
 
+    function checkTimeLeftTimer() {
+        const element = document.querySelector('#timeLeft');
+        if (!element) return false;
+
+        let remaining = null;
+        let source    = '';
+
+        // 1) Приоритет — текст (обычно обновляется live через JS)
+        const text = (element.textContent || '').replace(/\u00A0/g, ' ').trim();
+        const parsed = parseTimerText(text);
+        if (parsed && parsed > 0) {
+            remaining = parsed;
+            source = `text="${text}"`;
+        }
+
+        // 2) Fallback — атрибут data-timer (если текст пуст/не парсится)
+        if (remaining === null) {
+            const dataTimer = parseInt(element.getAttribute('data-timer') || '0', 10);
+            if (dataTimer > 0) {
+                remaining = dataTimer;
+                source = `data-timer=${dataTimer}`;
+            }
+        }
+
+        if (remaining === null) return false;
+
+        return `timeLeft: ${remaining}s [${source}]`;
+    }
+
+
+    // =========================================================
+    // #rwRing / #rwLeft   ("until next claim")
+    // Пример:
+    //   <div id="rwRing" class="rw-ring filling">
+    //     <div><b id="rwLeft">04:22</b><small>until next claim</small></div>
+    //   </div>
+    // =========================================================
+
+    function checkRwRingTimer() {
+        const leftEl = document.querySelector('#rwLeft');
+        const ringEl = document.querySelector('#rwRing');
+
+        if (!leftEl && !ringEl) return false;
+
+        let total  = null;
+        let source = '';
+
+        // 1) Приоритет — #rwLeft (там только время, без мусора)
+        if (leftEl) {
+            const t = (leftEl.textContent || '').replace(/\u00A0/g, ' ').trim();
+            const parsed = parseTimerText(t);
+            if (parsed && parsed > 0) {
+                total  = parsed;
+                source = `rwLeft="${t}"`;
+            }
+        }
+
+        // 2) Fallback — весь #rwRing (текст "04:22 until next claim")
+        if (total === null && ringEl) {
+            const t = (ringEl.textContent || '').replace(/\u00A0/g, ' ').trim();
+            const parsed = parseTimerText(t);
+            if (parsed && parsed > 0) {
+                total  = parsed;
+                source = `rwRing="${t}"`;
+            }
+        }
+
+        if (total === null) return false;
+
+        // Мягкая проверка подписи — "until next claim"
+        const containerText = (ringEl ? ringEl.textContent : '') || '';
+        const hasLabel = /until\s+next\s+claim/i.test(containerText);
+
+        return `rwRing${hasLabel ? ' (until next claim)' : ''}: ${total}s [${source}]`;
+    }
     // =========================================================
     // ПАРСИНГ СУММЫ
     // =========================================================
@@ -711,12 +790,24 @@ function checkClock() {
 
         if (switched || fastSwitchStarted) return;
 
+        let detected;
+
+        // +++ NEW: #timeLeft (info-card "Time Left") +++
+        detected = checkTimeLeftTimer();
+        if (detected) { startFastTimer(detected); return; }
+
+        if (fastSwitchStarted) return;
+
+        // +++ NEW: #rwRing / #rwLeft ("until next claim") +++
+        detected = checkRwRingTimer();
+        if (detected) { startFastTimer(detected); return; }
+
+        if (fastSwitchStarted) return;
+
         // Баланс < клейма → сразу дальше
         if (checkBalanceVsClaim()) return;
 
         if (fastSwitchStarted) return;
-
-        let detected;
 
         // 1. #cooldown-value
         detected = checkCooldownValueTimer();
