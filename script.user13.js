@@ -20,7 +20,7 @@
     const faucetSites = [
         //'rushfaucet.top',
         // 'orthofaucet.com',
-        'readyfaucets.com',
+        //'readyfaucets.com',
 		'mix-crypto.com',
 		       // 'cryptosugar.site',
             // 'earnon.site',
@@ -69,7 +69,7 @@
 
     // Окно доступа (часы, локальное время браузера)
     const ALLOWED_HOUR_FROM = 3;   // 03:00 включительно
-    const ALLOWED_HOUR_TO   = 23;  // 12:00 НЕ включительно
+    const ALLOWED_HOUR_TO   = 11;  // 12:00 НЕ включительно
 
     function isTimeAllowedNow() {
         const h = new Date().getHours();
