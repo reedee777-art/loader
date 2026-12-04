@@ -20,7 +20,7 @@
     const faucetSites = [
         //'rushfaucet.top',
         // 'orthofaucet.com',
-        //'nextfaucet.com',
+        'readyfaucets.com',
 		'mix-crypto.com',
 		       // 'cryptosugar.site',
             // 'earnon.site',
@@ -62,7 +62,7 @@
 		 'zerpayz.com',
         'patti.click', 
         'mix-crypto.com',
-          //'freeltc5m.site',      
+        'readyfaucets.com',      
         'wcfaucet.site',
         'tfaucet.com'
     ];
@@ -112,7 +112,7 @@
         'mycryptocoin.click':       'https://mycryptocoin.click/?r=ty36rnj2',
         'luckfaucet.online':        'https://luckfaucet.online/',
         'freeflarcrypto.com':       'https://freeflarcrypto.com/?r=gb7qygfp',
-        'nextfaucet.com':           'https://nextfaucet.com/?r=eghujqes',
+        'readyfaucets.com':           'https://readyfaucets.com/faucet',
         'heavenltc.site':           'https://heavenltc.site/',
         'megafaucet.top':           'https://megafaucet.top/?r=mcamx474',
         'pocketfaucet.website':     'https://pocketfaucet.website/?r=g9ybxafz',
