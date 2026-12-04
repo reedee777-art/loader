@@ -21,7 +21,7 @@
         //'rushfaucet.top',
         // 'orthofaucet.com',
         //'nextfaucet.com',
-		//'instafaucet4gamers.xyz',
+		'mix-crypto.com',
 		       // 'cryptosugar.site',
             // 'earnon.site',
        // 'zerpayz.com',
@@ -61,7 +61,7 @@
        // 'luckfaucet.online',
 		 'zerpayz.com',
         'patti.click', 
-       // 'luckfaucet.online',
+        'mix-crypto.com',
           //'freeltc5m.site',      
         'wcfaucet.site',
         'tfaucet.com'
@@ -69,7 +69,7 @@
 
     // Окно доступа (часы, локальное время браузера)
     const ALLOWED_HOUR_FROM = 3;   // 03:00 включительно
-    const ALLOWED_HOUR_TO   = 15;  // 12:00 НЕ включительно
+    const ALLOWED_HOUR_TO   = 23;  // 12:00 НЕ включительно
 
     function isTimeAllowedNow() {
         const h = new Date().getHours();
@@ -104,7 +104,7 @@
         'takeltc.site':            'https://takeltc.site/?r=dhgtyyj7',     
         'zerpayz.com':            'https://zerpayz.com/#claim',
 		'patti.click':            'https://patti.click/',        
-        'instafaucet4gamers.xyz':            'https://instafaucet4gamers.xyz/?r=bgaa9uh8',		
+        'mix-crypto.com':            'https://mix-crypto.com/member/faucet/sol',		
 		        'cryptosugar.site':            'https://cryptosugar.site/?r=yx3735v8',
         'prairiehash.com':            'https://prairiehash.com/?r=sye9986g',        
         'diamondfaucet.site':       'https://diamondfaucet.site/?r=k5wpbx4x',
