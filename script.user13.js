@@ -58,7 +58,7 @@
     // =========================================================
 
     const TIME_RESTRICTED_SITES = [
-       // 'luckfaucet.online',
+        'kronaz.com',
 		 'zerpayz.com',
         'patti.click', 
         'mix-crypto.com',
@@ -69,7 +69,7 @@
 
     // Окно доступа (часы, локальное время браузера)
     const ALLOWED_HOUR_FROM = 3;   // 03:00 включительно
-    const ALLOWED_HOUR_TO   = 11;  // 12:00 НЕ включительно
+    const ALLOWED_HOUR_TO   = 14;  // 12:00 НЕ включительно
 
     function isTimeAllowedNow() {
         const h = new Date().getHours();
