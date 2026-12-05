@@ -20,7 +20,7 @@
     const faucetSites = [
         //'rushfaucet.top',
         // 'orthofaucet.com',
-        //'readyfaucets.com',
+        'kronaz.com',
 		'mix-crypto.com',
 		       // 'cryptosugar.site',
             // 'earnon.site',
@@ -112,7 +112,7 @@
         'mycryptocoin.click':       'https://mycryptocoin.click/?r=ty36rnj2',
         'luckfaucet.online':        'https://luckfaucet.online/',
         'freeflarcrypto.com':       'https://freeflarcrypto.com/?r=gb7qygfp',
-        'readyfaucets.com':           'https://readyfaucets.com/faucet',
+        'kronaz.com':           'https://kronaz.com/crane',
         'heavenltc.site':           'https://heavenltc.site/',
         'megafaucet.top':           'https://megafaucet.top/?r=mcamx474',
         'pocketfaucet.website':     'https://pocketfaucet.website/?r=g9ybxafz',
