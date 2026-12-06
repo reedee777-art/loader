@@ -20,7 +20,7 @@
     const faucetSites = [
         //'rushfaucet.top',
         // 'orthofaucet.com',
-        'kronaz.com',
+       // 'kronaz.com',
 		//'mix-crypto.com',
 		       // 'cryptosugar.site',
             // 'earnon.site',
