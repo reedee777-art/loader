@@ -33,7 +33,7 @@
         'luckfaucet.online',
         'cointly.top',        
         // 'diamondfaucet.site',
-         'mycryptocoin.click',
+         //'mycryptocoin.click',
         //'megafaucet.top',
         // 'heavenltc.site',
         // 'wcfaucet.site',
