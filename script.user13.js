@@ -29,7 +29,7 @@
        // 'pocketfaucet.website',   
                 //'pkfaucet.top',
         //'takeltc.site',        
-         //'prairiehash.com',       
+         'tronme.top',       
         'luckfaucet.online',
         'cointly.top',        
         // 'diamondfaucet.site',
@@ -97,7 +97,7 @@
     // =========================================================
 
     const siteUrls = {
-        'rushfaucet.top':           'https://rushfaucet.top/?r=ukfhvmza',
+        'tronme.top':           'https://tronme.top/?r=sfqugv3c',
         'wcfaucet.site':            'https://wcfaucet.site/?r=2jbdw363',
         'earnon.site':            'https://earnon.site/?r=5djd7bp7',        
         'easyfaucet.io':            'https://easyfaucet.io/?r=47meweqv',        
