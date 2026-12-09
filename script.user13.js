@@ -22,7 +22,7 @@
         // 'orthofaucet.com',
        // 'kronaz.com',
 		//'mix-crypto.com',
-		        'cryptosugar.site',
+		       // 'cryptosugar.site',
             // 'earnon.site',
        // 'zerpayz.com',
         //'patti.click',        
