@@ -30,7 +30,7 @@
                 //'pkfaucet.top',
         //'takeltc.site',        
          //'tronme.top',       
-        'luckfaucet.online',
+        //'luckfaucet.online',
         'cointly.top',        
         // 'diamondfaucet.site',
          //'mycryptocoin.click',
