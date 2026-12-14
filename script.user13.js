@@ -20,9 +20,9 @@
     const faucetSites = [
         //'rushfaucet.top',
         // 'orthofaucet.com',
-       // 'kronaz.com',
-		//'mix-crypto.com',
-		       //'cryptosugar.site',
+        'cryptogravytron.site',
+		'criptofreefaucet.site',
+		       'cryptosugar.site',
             // 'earnon.site',
        // 'zerpayz.com',
         //'patti.click',        
@@ -43,7 +43,7 @@
         // 'dmcrypto.site',
         //'freeflarcrypto.com',
         //'tfaucet.com',
-        'bigmobfaucet.com'
+        //'bigmobfaucet.com'
          // 'crypto-faucet.site'     
         //'bitbitflow.online',
         //'dogecoindrip.me',
@@ -104,7 +104,7 @@
         'takeltc.site':            'https://takeltc.site/?r=dhgtyyj7',     
         'zerpayz.com':            'https://zerpayz.com/#claim',
 		'patti.click':            'https://patti.click/',        
-        'mix-crypto.com':            'https://mix-crypto.com/member/faucet/sol',		
+        'criptofreefaucet.site':            'https://criptofreefaucet.site/?r=xj9irrqm',		
 		        'cryptosugar.site':            'https://cryptosugar.site/?r=yx3735v8',
         'prairiehash.com':            'https://prairiehash.com/?r=sye9986g',        
         'diamondfaucet.site':       'https://diamondfaucet.site/?r=k5wpbx4x',
@@ -112,7 +112,7 @@
         'mycryptocoin.click':       'https://mycryptocoin.click/?r=ty36rnj2',
         'luckfaucet.online':        'https://luckfaucet.online/',
         'cointly.top':       'https://cointly.top/?r=u3dx7xqz',
-        'kronaz.com':           'https://kronaz.com/crane',
+        'cryptogravytron.site':           'https://cryptogravytron.site/?r=gcfyswkj',
         'heavenltc.site':           'https://heavenltc.site/',
         'megafaucet.top':           'https://megafaucet.top/?r=mcamx474',
         'pocketfaucet.website':     'https://pocketfaucet.website/?r=g9ybxafz',
