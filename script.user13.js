@@ -25,7 +25,7 @@
 		       //'cryptosugar.site',
             // 'earnon.site',
        // 'zerpayz.com',
-        //'arcanaearn.online',        
+        'arcanaearn.online',        
        // 'pocketfaucet.website',   
                 //'pkfaucet.top',
         //'takeltc.site',        
