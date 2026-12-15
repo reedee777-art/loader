@@ -34,7 +34,7 @@
         //'cointly.top',        
         // 'diamondfaucet.site',
          //'mycryptocoin.click',
-        'nothingcry.site',
+        //'nothingcry.site',
         // 'heavenltc.site',
         // 'wcfaucet.site',
        // 'ogmaads.space',
