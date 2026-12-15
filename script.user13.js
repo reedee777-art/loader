@@ -22,7 +22,7 @@
         // 'orthofaucet.com',
         'cryptogravytron.site',
 		//'criptofreefaucet.site',
-		       //'cryptosugar.site',
+		       'cryptosugar.site',
             // 'earnon.site',
        // 'zerpayz.com',
         'arcanaearn.online',        
