@@ -19,7 +19,7 @@
 
     const faucetSites = [
         //'rushfaucet.top',
-        // 'orthofaucet.com',
+         'cornearn.win',
         'cryptogravytron.site',
 		//'criptofreefaucet.site',
 		       'cryptosugar.site',
@@ -102,7 +102,7 @@
         'earnon.site':            'https://earnon.site/?r=5djd7bp7',        
         'coin-drip.com':            'https://coin-drip.com/?r=g7ve38yz',        
         'starfaucet.win':            'https://starfaucet.win/',     
-        'zerpayz.com':            'https://zerpayz.com/#claim',
+        'cornearn.win':            'https://cornearn.win/?r=9mtqkk86',
 		'arcanaearn.online':            'https://arcanaearn.online/?r=qt3ss4qa',        
         'criptofreefaucet.site':            'https://criptofreefaucet.site/?r=xj9irrqm',		
 		        'cryptosugar.site':            'https://cryptosugar.site/?r=yx3735v8',
