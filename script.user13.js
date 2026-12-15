@@ -27,7 +27,7 @@
        // 'zerpayz.com',
         'arcanaearn.online',        
        // 'pocketfaucet.website',   
-                //'pkfaucet.top',
+                'cryptogravyusdt.site',
         //'takeltc.site',        
          //'tronme.top',       
        // 'luckfaucet.online',
@@ -40,7 +40,7 @@
        // 'ogmaads.space',
         // 'mooncrypto.space',
         // 'coin-rush.site'
-         'faucetjems.top',
+        // 'faucetjems.top',
         //'freeflarcrypto.com',
         //'tfaucet.com',
         'bigmobfaucet.com'
@@ -98,7 +98,7 @@
 
     const siteUrls = {
         'tronme.top':           'https://tronme.top/?r=sfqugv3c',
-        'wcfaucet.site':            'https://wcfaucet.site/?r=2jbdw363',
+        'cryptogravyusdt.site':            'https://cryptogravyusdt.site/?r=wn2xxd96',
         'earnon.site':            'https://earnon.site/?r=5djd7bp7',        
         'easyfaucet.io':            'https://easyfaucet.io/?r=47meweqv',        
         'takeltc.site':            'https://takeltc.site/?r=dhgtyyj7',     
