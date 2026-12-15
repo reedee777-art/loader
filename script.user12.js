@@ -78,7 +78,7 @@
 
     const isSolText = (t) => {
         const s = (t || '').toLowerCase();
-        return s.includes('Pepe') || /(^|\s)pepe(\s|$)/.test(s);
+        return s.includes('pepe') || /(^|\s)pepe(\s|$)/.test(s);
     };
 
     // ============ SWAP helpers ============
