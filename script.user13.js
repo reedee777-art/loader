@@ -39,8 +39,8 @@
         // 'wcfaucet.site',
        // 'ogmaads.space',
         // 'mooncrypto.space',
-         'coin-rush.site'
-        // 'dmcrypto.site',
+        // 'coin-rush.site'
+         'faucetjems.top'
         //'freeflarcrypto.com',
         //'tfaucet.com',
         //'bigmobfaucet.com'
@@ -118,7 +118,7 @@
         'pocketfaucet.website':     'https://pocketfaucet.website/?r=g9ybxafz',
         'ogmaads.space':               'https://ogmaads.space/?r=n4gwjheb',
         'pkfaucet.top':             'https://pkfaucet.top/?r=vznc96ex',
-        'dmcrypto.site':            'https://dmcrypto.site/?r=6ruphfyk',
+        'faucetjems.top':            'https://faucetjems.top/?r=xb8k25se',
         'coin-rush.site':         'https://coin-rush.site/?r=qwzj4skg',
         'orthofaucet.com':          'https://orthofaucet.com/',
         'bigmobfaucet.com':         'https://bigmobfaucet.com/?r=9zv84qrr',
