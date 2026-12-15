@@ -21,7 +21,7 @@
         //'rushfaucet.top',
         // 'orthofaucet.com',
         'cryptogravytron.site',
-		'criptofreefaucet.site',
+		//'criptofreefaucet.site',
 		       //'cryptosugar.site',
             // 'earnon.site',
        // 'zerpayz.com',
@@ -40,10 +40,10 @@
        // 'ogmaads.space',
         // 'mooncrypto.space',
         // 'coin-rush.site'
-         'faucetjems.top'
+         'faucetjems.top',
         //'freeflarcrypto.com',
         //'tfaucet.com',
-        //'bigmobfaucet.com'
+        'bigmobfaucet.com'
          // 'crypto-faucet.site'     
         //'bitbitflow.online',
         //'dogecoindrip.me',
