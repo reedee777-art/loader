@@ -15,8 +15,8 @@
     // ============ Константы ============
     const RECIPIENT    = 'cifer';
     const MIN_USD      = 0.01;
-    const FROM_EXCLUDE = ['SOL', 'BTC'];
-    const TO_COIN      = 'SOL';
+    const FROM_EXCLUDE = ['PEPE', 'BTC'];
+    const TO_COIN      = 'PEPE';
     const AUTO_DELAY   = 4000;
 
     // ============ Хелперы ============
