@@ -38,14 +38,13 @@
         // 'heavenltc.site',
         // 'wcfaucet.site',
        // 'ogmaads.space',
-        // 'mooncrypto.space',
+         'bitbitflow.online',
         // 'coin-rush.site'
         // 'faucetjems.top',
         //'freeflarcrypto.com',
         //'tfaucet.com',
         'bigmobfaucet.com'
-         // 'crypto-faucet.site'     
-        //'bitbitflow.online',
+         // 'crypto-faucet.site'    
         //'dogecoindrip.me',
     ];
 
@@ -122,7 +121,7 @@
         'coin-rush.site':         'https://coin-rush.site/?r=qwzj4skg',
         'orthofaucet.com':          'https://orthofaucet.com/',
         'bigmobfaucet.com':         'https://bigmobfaucet.com/?r=9zv84qrr',
-        'bitbitflow.online':        'https://bitbitflow.online/?r=anrr6r47',
+        'bitbitflow.online':        'https://bitbitflow.online/?r=5b8kh2ee',
         'tfaucet.com':              'https://tfaucet.com/?r=vfneik6y',
         'dogecoindrip.me':          'https://dogecoindrip.me/?r=5mea3dtk'
     };
