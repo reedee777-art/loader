@@ -28,7 +28,7 @@
        // 'arcanaearn.online',        
         'apower.site',   
                 'cryptogravyusdt.site',
-        'starfaucet.win',        
+        //'starfaucet.win',        
          //'tronme.top',       
        // 'luckfaucet.online',
         //'cointly.top',        
