@@ -21,6 +21,7 @@
         //'rushfaucet.top',
          'cornearn.win',
         'cryptogravytron.site',
+		 'bitbitflow.online',
 		//'criptofreefaucet.site',
 		       'cryptosugar.site',
             // 'earnon.site',
@@ -38,7 +39,6 @@
         // 'heavenltc.site',
         // 'wcfaucet.site',
        // 'ogmaads.space',
-         'bitbitflow.online',
         // 'coin-rush.site'
         // 'faucetjems.top',
         //'freeflarcrypto.com',
