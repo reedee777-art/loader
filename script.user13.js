@@ -22,7 +22,7 @@
          'cornearn.win',
         'cryptogravytron.site',
 		//'criptofreefaucet.site',
-		       //'cryptosugar.site',
+		       'cryptosugar.site',
             // 'earnon.site',
         //'coin-drip.com',
        // 'arcanaearn.online',        
