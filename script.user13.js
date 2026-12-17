@@ -20,7 +20,7 @@
     const faucetSites = [
         //'rushfaucet.top',
          'cornearn.win',
-        'cryptogravytron.site',
+       // 'cryptogravytron.site',
 		 'bitbitflow.online',
 		//'criptofreefaucet.site',
 		       'cryptosugar.site',
