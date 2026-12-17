@@ -26,7 +26,7 @@
 		//'criptofreefaucet.site',
 		       'cryptosugar.site',
             // 'earnon.site',
-        //'coin-drip.com',
+        'coin-drip.com',
        // 'arcanaearn.online',        
         'apower.site',   
                 //'cryptogravyusdt.site',
