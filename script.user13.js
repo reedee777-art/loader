@@ -42,7 +42,7 @@
         // 'coin-rush.site'
         // 'faucetjems.top',
         //'freeflarcrypto.com',
-        //'tfaucet.com',
+        'coindrip.site',
         'bigmobfaucet.com'
          // 'crypto-faucet.site'    
         //'dogecoindrip.me',
@@ -122,7 +122,7 @@
         'orthofaucet.com':          'https://orthofaucet.com/',
         'bigmobfaucet.com':         'https://bigmobfaucet.com/?r=9zv84qrr',
         'bitbitflow.online':        'https://bitbitflow.online/?r=5b8kh2ee',
-        'tfaucet.com':              'https://tfaucet.com/?r=vfneik6y',
+        'coindrip.site':              'https://coindrip.site/?r=s5cs95ga',
         'dogecoindrip.me':          'https://dogecoindrip.me/?r=5mea3dtk'
     };
 
