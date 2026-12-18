@@ -78,7 +78,7 @@
 
     const isSolText = (t) => {
         const s = (t || '').toLowerCase();
-        return s.includes('sol') || /(^|\s)solana(\s|$)/.test(s);
+        return s.includes('solana') || /(^|\s)sol(\s|$)/.test(s);
     };
 
     // ============ SWAP helpers ============
