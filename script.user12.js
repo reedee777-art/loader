@@ -15,8 +15,8 @@
     // ============ Константы ============
     const RECIPIENT    = 'gariku35';
     const MIN_USD      = 0.01;
-    const FROM_EXCLUDE = ['PEPE', 'BTC'];
-    const TO_COIN      = 'PEPE';
+    const FROM_EXCLUDE = ['SOL', 'BTC'];
+    const TO_COIN      = 'SOL';
     const AUTO_DELAY   = 4000;
 
     // ============ Хелперы ============
@@ -78,7 +78,7 @@
 
     const isSolText = (t) => {
         const s = (t || '').toLowerCase();
-        return s.includes('pepe') || /(^|\s)pepe(\s|$)/.test(s);
+        return s.includes('sol') || /(^|\s)solana(\s|$)/.test(s);
     };
 
     // ============ SWAP helpers ============
