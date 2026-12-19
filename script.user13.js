@@ -22,7 +22,7 @@
          'cornearn.win',
 		 'bitbitflow.online',
 	        'cryptogravytron.site',	
-		        'nothingcry.site',
+		       // 'nothingcry.site',
 		//'criptofreefaucet.site',
 		       'cryptosugar.site',
             // 'earnon.site',
