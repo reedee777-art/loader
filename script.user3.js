@@ -55,7 +55,7 @@
             } else {
                 console.log('[Bigmob] Button is locked/disabled, skip');
             }
-        }, 4000);
+        }, 5000);
     }
 
     // ---- AdsLab ----
@@ -94,7 +94,7 @@
             } else {
                 console.log('[AdsLab] Button is disabled, skip');
             }
-        }, 4000);
+        }, 5000);
     }
 
     // ---- Klaim DOGE ----
@@ -123,7 +123,7 @@
             } else {
                 console.log('[Klaim] Button is locked/disabled, skip');
             }
-        }, 4000);
+        }, 5000);
     }
 
     function check() {
@@ -141,5 +141,5 @@
         attributes: true
     });
 
-    setInterval(check, 4000);
+    setInterval(check, 5000);
 })();
