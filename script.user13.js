@@ -35,7 +35,7 @@
        // 'luckfaucet.online',
         //'cointly.top',        
          '123faucet.com',
-         //'mycryptocoin.click',
+         'cointlyusd.top',
          'cryptogravy.site',
         // 'wcfaucet.site',
        // 'ogmaads.space',
@@ -96,7 +96,7 @@
     // =========================================================
 
     const siteUrls = {
-        'tronme.top':           'https://tronme.top/?r=sfqugv3c',
+        'cointlyusd.top':           'https://cointlyusd.top/?r=93g7b24r',
         'cryptogravyusdt.site':            'https://cryptogravyusdt.site/?r=wn2xxd96',
         'earnon.site':            'https://earnon.site/?r=5djd7bp7',        
         'coin-drip.com':            'https://coin-drip.com/?r=g7ve38yz',        
