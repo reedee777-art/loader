@@ -1,78 +1,64 @@
 // ==UserScript==
-// @name         Faucet Auto Redirect222
+// @name         ADSLab Auto Reload
 // @namespace    http://tampermonkey.net/
 // @version      1.0
-// @description  Redirect from verify pages to faucet pages after 5 seconds
-// @author       YourName
-// @match        https://linksfly.link/faucet/currency/*/validate/4
-// @match        https://vipcoinfaucet.com/faucet/currency/*/validate/4
-// @match        https://gamerlee.com/links/currency/ltc/*
-// @match        *://*/*/*/currency/*/validate/4
-// @match        *://*/*/*/*/validate/4
+// @description  Автоматически нажимает кнопку Reload через 65 секунд после загрузки страницы
+// @author       you
+// @match        https://adslab.me/*
 // @grant        none
+// @run-at       document-idle
 // ==/UserScript==
 
-(function() {
+(function () {
     'use strict';
 
-    // Get current URL
-    const currentUrl = window.location.href;
+    const DELAY_MS = 65 * 1000; // 65 секунд
 
-    // Extract the base URL and currency from the current path
-    // Pattern: https://domain.com/faucet/currency/XXXX/validate/4
-    const urlParts = currentUrl.split('/');
-    const verifyIndex = urlParts.indexOf('validate');
+    // Ищем кнопку Reload по тексту и классам/иконке
+    function findReloadButton() {
+        // Вариант 1: по классам + тексту
+        const buttons = document.querySelectorAll('button');
+        for (const btn of buttons) {
+            const text = (btn.textContent || '').trim().toLowerCase();
+            const hasRefreshIcon = btn.querySelector('svg.lucide-refresh-cw');
+            const hasBaseClasses =
+                btn.classList.contains('flex-1') &&
+                btn.classList.contains('rounded-xl');
 
-    if (verifyIndex !== -1) {
-        // Remove 'verify' from the path to get the target URL
-        const targetParts = urlParts.slice(0, verifyIndex);
-        const targetUrl = targetParts.join('/');
-
-        // Also handle case where there might be trailing slashes
-        const cleanTargetUrl = targetUrl.replace(/\/+$/, '');
-
-        console.log(`Will redirect to: ${cleanTargetUrl} in 5 seconds`);
-
-        // Show a message to the user
-        const message = document.createElement('div');
-        message.style.cssText = `
-            position: fixed;
-            top: 20px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: rgba(0,0,0,0.8);
-            color: #fff;
-            padding: 15px 25px;
-            border-radius: 8px;
-            font-family: Arial, sans-serif;
-            font-size: 16px;
-            z-index: 9999;
-            text-align: center;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-        `;
-        message.innerHTML = `Redirecting to faucet page in <span id="countdown">5</span> seconds...`;
-        document.body.appendChild(message);
-
-        // Countdown timer
-        let seconds = 5;
-        const countdownElement = document.getElementById('countdown');
-
-        const countdownInterval = setInterval(() => {
-            seconds--;
-            if (countdownElement) {
-                countdownElement.textContent = seconds;
+            if (text === 'reload' && (hasRefreshIcon || hasBaseClasses)) {
+                return btn;
             }
-            if (seconds <= 0) {
-                clearInterval(countdownInterval);
-                window.location.href = cleanTargetUrl;
+        }
+        // Вариант 2: просто по тексту "Reload"
+        for (const btn of buttons) {
+            if ((btn.textContent || '').trim().toLowerCase() === 'reload') {
+                return btn;
             }
-        }, 1000);
-
-        // Also trigger redirect after 5 seconds as backup
-        setTimeout(() => {
-            window.location.href = cleanTargetUrl;
-        }, 5000);
-    } else {
-        console.log('Current page is not a verify page, no redirect needed.');
+        }
+        return null;
     }
+
+    function clickWhenReady() {
+        const btn = findReloadButton();
+        if (btn && !btn.disabled) {
+            btn.click();
+            console.log('[ADSLab Auto Reload] Кнопка Reload нажата');
+            return true;
+        }
+        return false;
+    }
+
+    // Ждём 65 секунд, затем пытаемся нажать. Если кнопки ещё нет — пробуем каждые 2 сек.
+    setTimeout(() => {
+        if (clickWhenReady()) return;
+
+        const interval = setInterval(() => {
+            if (clickWhenReady()) {
+                clearInterval(interval);
+            }
+        }, 2000);
+
+        // Защита от бесконечного цикла — прекращаем через 60 сек попыток
+        setTimeout(() => clearInterval(interval), 60 * 1000);
+    }, DELAY_MS);
 })();
