@@ -24,7 +24,7 @@
 	        //'cryptogravytron.site',	
 		        'nothingcry.site',
 		//'criptofreefaucet.site',
-		         //'cryptosugar.site',
+		         'cryptosugar.site',
             // 'earnon.site',
        // 'coin-drip.com',
        // 'arcanaearn.online',        
