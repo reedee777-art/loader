@@ -19,8 +19,8 @@
 
     const faucetSites = [
         //'rushfaucet.top',
-         'cornearn.win',
-		 'bitbitflow.online',
+        // 'cornearn.win',
+		 //'bitbitflow.online',
 	        //'cryptogravytron.site',	
 		        'nothingcry.site',
 		//'criptofreefaucet.site',
@@ -38,7 +38,7 @@
          //'cointlyusd.top',
          //'cryptogravy.site',
         // 'wcfaucet.site',
-        'ogmaads.space',
+       // 'ogmaads.space',
         // 'coin-rush.site'
         // 'faucetjems.top',
         //'freeflarcrypto.com',
