@@ -38,7 +38,7 @@
          //'cointlyusd.top',
          //'cryptogravy.site',
         // 'wcfaucet.site',
-       // 'ogmaads.space',
+        'ogmaads.space',
         // 'coin-rush.site'
         // 'faucetjems.top',
         //'freeflarcrypto.com',
