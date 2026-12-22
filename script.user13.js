@@ -109,7 +109,7 @@
         'apower.site':       'https://apower.site/?r=4aemjb4t',
         'crypto-faucet.site':       'https://crypto-faucet.site/?r=g3rczpj9',
         '123faucet.com':       'https://123faucet.com/?r=mazn64um',
-        'luckfaucet.online':        'https://luckfaucet.online/',
+        'luckfaucet.online':        'https://luckfaucet.online/?r=vwhdaf5w',
         'cointly.top':       'https://cointly.top/?r=u3dx7xqz',
         'cryptogravytron.site':           'https://cryptogravytron.site/?r=gcfyswkj',
         'cryptogravy.site':           'https://cryptogravy.site/?r=mcp72wiz',
