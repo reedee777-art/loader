@@ -44,7 +44,7 @@
         // 'faucetjems.top',
         //'freeflarcrypto.com',
         //'coindrip.site',
-        'bigmobfaucet.com'
+       // 'bigmobfaucet.com'
          // 'crypto-faucet.site'    
         //'dogecoindrip.me',
     ];
