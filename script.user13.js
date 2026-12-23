@@ -58,7 +58,6 @@
     // =========================================================
 
     const TIME_RESTRICTED_SITES = [
-        'luckfaucet.online',
 		 'zerpayz.com',
         'patti.click', 
         'mix-crypto.com',
