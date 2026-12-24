@@ -277,7 +277,7 @@
             log('=== SWAP: готово ===');
             log('Переход на /wallet/send через 2с…');
             setTimeout(() => {
-                window.location.href = 'https://faucetpay.io/wallet/send';
+                window.location.href = 'https://faucetpay.io/en/wallet/send';
             }, 2000);
         }
     }
