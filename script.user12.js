@@ -13,7 +13,7 @@
     'use strict';
 
     // ============ Константы ============
-    const RECIPIENT    = 'gariku35';
+    const RECIPIENT    = 'cifer';
     const MIN_USD      = 0.01;
     const FROM_EXCLUDE = ['SOL', 'BTC'];
     const TO_COIN      = 'SOL';
