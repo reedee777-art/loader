@@ -795,7 +795,27 @@ function checkClock() {
 
         return false;
     }
+      // =========================================================
+    // ПРОВЕРКА КНОПКИ #claim-button С ТЕКСТОМ "Next claim in MM:SS"
+    // Пример: <button id="claim-button" type="submit" disabled="">Next claim in 52:15</button>
+    // =========================================================
 
+    function checkClaimButtonTimer() {
+        if (switched || fastSwitchStarted) return false;
+
+        const btn = document.querySelector('#claim-button');
+        if (!btn) return false;
+
+        const text = (btn.textContent || '').replace(/\u00A0/g, ' ').trim();
+        if (!/next\s+claim\s+in/i.test(text)) return false;
+
+        const total = parseTimerText(text);
+        if (!total || total <= 0) return false;
+
+        console.log('[Auto-Switcher] #claim-button timer:', text, '→', total + 's');
+        startFastTimer(`claim-button: ${text}`);
+        return true;
+    }
 
     // =========================================================
     // ОБЩАЯ ПРОВЕРКА ВСЕХ ТАЙМЕРОВ
@@ -806,7 +826,8 @@ function checkClock() {
 
         // +++ ДОБАВЛЕНО: спец. проверка страницы /claim для cryptosugar +++
         if (checkCryptoSugarClaimPage()) return;
-
+        // +++ NEW: кнопка #claim-button с "Next claim in MM:SS" +++
+        if (checkClaimButtonTimer()) return;
         // ↓↓↓ Сначала #countdown — самый частый случай ↓↓↓
         if (checkCountdownElement()) return;
 
