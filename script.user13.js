@@ -19,7 +19,7 @@
 
     const faucetSites = [
         'litoping.com',
-        // 'cornearn.win',
+         'fastclaim.top',
 		         'tronme.top',
 		        // 'cornearn.win',
 		 //'bitbitflow.online',
@@ -99,7 +99,7 @@
         'cointlyusd.top':           'https://cointlyusd.top/?r=93g7b24r',
 		        'tronme.top':           'https://tronme.top',
         'cryptogravyusdt.site':            'https://cryptogravyusdt.site/?r=wn2xxd96',
-        'earnon.site':            'https://earnon.site/?r=5djd7bp7',        
+        'fastclaim.top':            'https://fastclaim.top',        
         'coin-drip.com':            'https://coin-drip.com/?r=g7ve38yz',        
         'starfaucet.win':            'https://starfaucet.win/',     
         'cornearn.win':            'https://cornearn.win/?r=9mtqkk86',
