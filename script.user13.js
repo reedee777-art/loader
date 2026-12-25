@@ -51,7 +51,8 @@
 
     const NORMAL_DELAY = 24;
     const FAST_DELAY   = 2;
-
+      const LITOPING_DELAY = 40;        // таймер для litoping.com
+    const LITOPING_CLAIM_CLICK = 35;  // через сколько секунд нажать Claim
 
     // =========================================================
     // САЙТЫ, ДОСТУПНЫЕ ТОЛЬКО С 03:00 ДО 12:00
@@ -222,10 +223,17 @@
     // ОБЫЧНЫЙ ТАЙМЕР
     // =========================================================
 
+    // =========================================================
+    // ОБЫЧНЫЙ ТАЙМЕР
+    // =========================================================
+
     function startNormalTimer() {
         if (switched || switchTimeout) return;
 
-        let left = NORMAL_DELAY;
+        const isLitoping = hostname.includes('litoping.com');
+        const delay = isLitoping ? LITOPING_DELAY : NORMAL_DELAY;
+
+        let left = delay;
         indicator.textContent = `Next site in: ${left}s`;
 
         countdownInterval = setInterval(() => {
@@ -240,9 +248,23 @@
             }
         }, 1000);
 
+        // Для litoping.com — через 35 сек нажимаем Claim
+        if (isLitoping) {
+            setTimeout(() => {
+                if (switched) return;
+                const btn = document.querySelector('#claim-button');
+                if (btn) {
+                    console.log('[Auto-Switcher] litoping: clicking #claim-button');
+                    btn.click();
+                } else {
+                    console.log('[Auto-Switcher] litoping: #claim-button not found');
+                }
+            }, LITOPING_CLAIM_CLICK * 1000);
+        }
+
         switchTimeout = setTimeout(() => {
-            switchSite('normal 25 second timer');
-        }, NORMAL_DELAY * 1000);
+            switchSite(`normal ${delay} second timer`);
+        }, delay * 1000);
     }
 
 
