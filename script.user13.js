@@ -18,7 +18,7 @@
     // =========================================================
 
     const faucetSites = [
-        //'rushfaucet.top',
+        'litoping.com',
         // 'cornearn.win',
 		         'tronme.top',
 		        // 'cornearn.win',
@@ -60,15 +60,15 @@
     const TIME_RESTRICTED_SITES = [
 		 'zerpayz.com',
         'patti.click', 
-        'mix-crypto.com',
+        'litoping.com',
         'readyfaucets.com',      
         'wcfaucet.site',
         'tfaucet.com'
     ];
 
     // Окно доступа (часы, локальное время браузера)
-    const ALLOWED_HOUR_FROM = 3;   // 03:00 включительно
-    const ALLOWED_HOUR_TO   = 12;  // 12:00 НЕ включительно
+    const ALLOWED_HOUR_FROM = 2;   // 03:00 включительно
+    const ALLOWED_HOUR_TO   = 10;  // 12:00 НЕ включительно
 
     function isTimeAllowedNow() {
         const h = new Date().getHours();
@@ -120,7 +120,7 @@
         'pkfaucet.top':             'https://pkfaucet.top/?r=vznc96ex',
         'faucetjems.top':            'https://faucetjems.top/?r=xb8k25se',
         'coin-rush.site':         'https://coin-rush.site/?r=qwzj4skg',
-        'orthofaucet.com':          'https://orthofaucet.com/',
+        'litoping.com':          'https://litoping.com/en?ref=ciferglas%40gmail.com',
         'bigmobfaucet.com':         'https://bigmobfaucet.com/?r=9zv84qrr',
         'bitbitflow.online':        'https://bitbitflow.online/?r=5b8kh2ee',
         'coindrip.site':              'https://coindrip.site/?r=s5cs95ga',
