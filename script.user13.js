@@ -35,7 +35,7 @@
                 //'cryptogravyusdt.site',
         //'starfaucet.win',             
         'luckfaucet.online',
-        //'cointly.top',        
+        'cointly.top',        
          '123faucet.com',
          'cointlyusd.top',
          //'cryptogravy.site',
