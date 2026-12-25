@@ -18,7 +18,7 @@
     // =========================================================
 
     const faucetSites = [
-       // 'litoping.com',
+        'litoping.com',
          'fastclaim.top',
 		         'tronme.top',
 		        // 'cornearn.win',
@@ -60,7 +60,7 @@
     const TIME_RESTRICTED_SITES = [
 		 'zerpayz.com',
         'patti.click', 
-        'litoping.com',
+       // 'litoping.com',
         'readyfaucets.com',      
         'wcfaucet.site',
         'tfaucet.com'
