@@ -19,8 +19,9 @@
 
     const faucetSites = [
         'litoping.com',
+		  'lucktrx.site',
          'fastclaim.top',
-		         'tronme.top',
+		         //'tronme.top',
 		        // 'cornearn.win',
 		 //'bitbitflow.online',
 	        //'cryptogravytron.site',	
@@ -34,7 +35,7 @@
                 //'cryptogravyusdt.site',
         //'starfaucet.win',             
         'luckfaucet.online',
-        'cointly.top',        
+        //'cointly.top',        
          '123faucet.com',
          'cointlyusd.top',
          //'cryptogravy.site',
@@ -125,7 +126,7 @@
         'bigmobfaucet.com':         'https://bigmobfaucet.com/?r=9zv84qrr',
         'bitbitflow.online':        'https://bitbitflow.online/?r=5b8kh2ee',
         'coindrip.site':              'https://coindrip.site/?r=s5cs95ga',
-        'dogecoindrip.me':          'https://dogecoindrip.me/?r=5mea3dtk'
+        'lucktrx.site':          'https://lucktrx.site/'
     };
 
 
