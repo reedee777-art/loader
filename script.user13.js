@@ -63,7 +63,7 @@
 		 'zerpayz.com',
         'patti.click', 
        // 'litoping.com',
-        'readyfaucets.com',      
+        'luckfaucet.online',      
         'wcfaucet.site',
         'tfaucet.com'
     ];
