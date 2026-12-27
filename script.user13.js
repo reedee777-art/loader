@@ -52,8 +52,8 @@
 
     const NORMAL_DELAY = 24;
     const FAST_DELAY   = 2;
-      const LITOPING_DELAY = 40;        // таймер для litoping.com
-    const LITOPING_CLAIM_CLICK = 35;  // через сколько секунд нажать Claim
+      const LITOPING_DELAY = 50;        // таймер для litoping.com
+    const LITOPING_CLAIM_CLICK = 42;  // через сколько секунд нажать Claim
 
     // =========================================================
     // САЙТЫ, ДОСТУПНЫЕ ТОЛЬКО С 03:00 ДО 12:00
