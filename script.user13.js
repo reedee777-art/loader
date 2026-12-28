@@ -21,7 +21,7 @@
         'litoping.com',
 		  'lucktrx.site',
          //'fastclaim.top',
-		         //'tronme.top',
+		         'tronme.top',
 		        // 'cornearn.win',
 		 //'bitbitflow.online',
 	        //'cryptogravytron.site',	
