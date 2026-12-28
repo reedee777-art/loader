@@ -403,26 +403,30 @@
     // COOLDOWN + #timer
     // =========================================================
 
-    function checkCooldownTimer() {
-        const timerElement = document.querySelector('#timer');
-        if (!timerElement) return false;
+function checkCooldownTimer() {
+    // Проверяем оба возможных селектора
+    const timerElement =
+        document.querySelector('#timer') ||
+        document.querySelector('#cooldownTimer');
 
-        const text = timerElement.textContent.replace(/\u00A0/g, ' ').trim();
-        const totalSeconds = parseTimerText(text);
+    if (!timerElement) return false;
 
-        if (!totalSeconds || totalSeconds <= 0) return false;
+    const text = timerElement.textContent.replace(/\u00A0/g, ' ').trim();
+    const totalSeconds = parseTimerText(text);
 
-        const article = timerElement.closest('article');
-        if (article) {
-            const articleText = article.textContent;
-            if (/cooldown/i.test(articleText) ||
-                /time\s+until\s+your\s+next/i.test(articleText)) {
-                return `Cooldown: ${text}`;
-            }
+    if (!totalSeconds || totalSeconds <= 0) return false;
+
+    const article = timerElement.closest('article');
+    if (article) {
+        const articleText = article.textContent;
+        if (/cooldown/i.test(articleText) ||
+            /time\s+until\s+your\s+next/i.test(articleText)) {
+            return `Cooldown: ${text}`;
         }
-
-        return false;
     }
+
+    return false;
+}
 
 
     // =========================================================
