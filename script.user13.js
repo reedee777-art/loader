@@ -402,9 +402,7 @@
     // =========================================================
     // COOLDOWN + #timer
     // =========================================================
-
 function checkCooldownTimer() {
-    // Проверяем оба возможных селектора
     const timerElement =
         document.querySelector('#timer') ||
         document.querySelector('#cooldownTimer');
@@ -416,6 +414,12 @@ function checkCooldownTimer() {
 
     if (!totalSeconds || totalSeconds <= 0) return false;
 
+    // Если это #cooldownTimer — принимаем без проверки <article>
+    if (timerElement.id === 'cooldownTimer') {
+        return `Cooldown #cooldownTimer: ${text}`;
+    }
+
+    // Для #timer — старая логика с <article>
     const article = timerElement.closest('article');
     if (article) {
         const articleText = article.textContent;
@@ -427,6 +431,7 @@ function checkCooldownTimer() {
 
     return false;
 }
+
 
 
     // =========================================================
