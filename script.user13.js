@@ -39,7 +39,7 @@
          //'123faucet.com',
          'cointlyusd.top',
          //'cryptogravy.site',
-        // 'wcfaucet.site',
+         'adcoins.cc'
        // 'ogmaads.space',
         // 'coin-rush.site'
         // 'faucetjems.top',
@@ -119,7 +119,7 @@
         'nothingcry.site':           'https://nothingcry.site/?r=n3zvdwb7',
         'pocketfaucet.website':     'https://pocketfaucet.website/?r=g9ybxafz',
         'ogmaads.space':               'https://ogmaads.space/?r=n4gwjheb',
-        'pkfaucet.top':             'https://pkfaucet.top/?r=vznc96ex',
+        'adcoins.cc':             'https://adcoins.cc/faucet',
         'faucetjems.top':            'https://faucetjems.top/?r=xb8k25se',
         'coin-rush.site':         'https://coin-rush.site/?r=qwzj4skg',
         'litoping.com':          'https://litoping.com/en?ref=ciferglas%40gmail.com',
