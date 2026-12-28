@@ -20,7 +20,7 @@
     const faucetSites = [
         'litoping.com',
 		  'lucktrx.site',
-         'fastclaim.top',
+         //'fastclaim.top',
 		         //'tronme.top',
 		        // 'cornearn.win',
 		 //'bitbitflow.online',
