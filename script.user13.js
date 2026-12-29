@@ -39,7 +39,7 @@
          //'123faucet.com',
          'cointlyusd.top',
          //'cryptogravy.site',
-         'adcoins.cc'
+         //'adcoins.cc'
        // 'ogmaads.space',
         // 'coin-rush.site'
         // 'faucetjems.top',
