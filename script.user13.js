@@ -21,7 +21,7 @@
         'litoping.com',
 		  'lucktrx.site',
          //'fastclaim.top',
-		         'tronme.top',
+		         //'tronme.top',
 		        // 'cornearn.win',
 		 //'bitbitflow.online',
 	        //'cryptogravytron.site',	
@@ -37,7 +37,7 @@
         'luckfaucet.online',
         //'cointly.top',        
          //'123faucet.com',
-         'cointlyusd.top',
+        // 'cointlyusd.top',
          //'cryptogravy.site',
          //'adcoins.cc'
        // 'ogmaads.space',
